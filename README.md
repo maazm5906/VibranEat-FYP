@@ -126,11 +126,11 @@ Copy
 Edit
 pip install -r requirements.txt
 🧑‍💻 Author
-Mubashir Ajaz
+Muhammad Maaz
 BS Computer Science, FAST-NUCES
 AI & ML Enthusiast | Researcher
 
 📬 Contact
 For collaboration, research inquiries, or productization:
 
-📧 mubashirajaz17@gmaiil.com
+📧 maazm5906@gmaiil.com
